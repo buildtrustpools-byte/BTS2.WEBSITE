@@ -1,4 +1,13 @@
- :root{--navy:#071d2b;--navy2:#0d2d3d;--aqua:#53d6d0;--aqua-dark:#18a9a6;--ink:#122b37;--muted:#657781;--paper:#f5f8f7;--white:#fff;--line:#dfe8e7;--serif:Georgia,"Times New Roman",serif}
+ :root{--navy: #00041c;
+  --navy2: #001b7f;
+  --aqua: #349dff;
+  --aqua-dark: #0045d5;
+  --ink: #00041c;
+  --muted: #526b85;
+  --paper: #f4f9ff;
+  --white: #ffffff;
+  --line: #d8e9f8;
+  --serif: Georgia, "Times New Roman", serif;}
 *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;color:var(--ink);font-family:"DM Sans","Noto Sans Khmer",sans-serif;background:#fff}body.khmer{font-family:"Noto Sans Khmer","DM Sans",sans-serif}a{color:inherit;text-decoration:none}.container{width:min(1180px,calc(100% - 48px));margin:auto}
 .topbar{background:#051722;color:#b8c9ce;font-size:11px;letter-spacing:.08em;text-transform:uppercase}.topbar-inner{height:36px;display:flex;align-items:center;justify-content:space-between}.topbar-right{display:flex;align-items:center;gap:9px}.top-dot{width:6px;height:6px;border-radius:50%;background:var(--aqua)}
 .site-header{height:82px;background:#fff;position:sticky;top:0;z-index:50;box-shadow:0 5px 24px #071d2b0b}.nav-wrap{height:100%;display:flex;align-items:center;justify-content:space-between}.brand{display:flex;align-items:center}.brand-logo{display:block;width:180px;height:58px;object-fit:cover;object-position:center}
